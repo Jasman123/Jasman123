@@ -59,13 +59,13 @@ Multi-document RAG API — upload PDFs, ask questions across them, get answers g
 - **Auth:** JWT access/refresh tokens, Postgres-backed user store
 
 ### [Fastapi-repo-project](https://github.com/Jasman123/Fastapi-repo-project)
-A monorepo of LangGraph agent projects:
-- **Autonomous Research Agent** — plans, searches the web, and writes structured research reports end to end
-- **[Support Agent with RAG](https://github.com/Jasman123/Fastapi-repo-project/tree/feat/support-agent)** — customer-support assistant grounded in a knowledge base, hybrid retrieval, streaming responses
-- **Lead-Generation Agent** — headless-browser lead/job discovery synced to Google Sheets
+A monorepo of LangGraph agent projects, including a **[Support Agent with RAG](https://github.com/Jasman123/Fastapi-repo-project/tree/feat/support-agent)** — a customer-support assistant grounded in a knowledge base, with hybrid retrieval and streaming responses.
 
 ### [Portfolio & case studies](https://jasman123.github.io/jasman-portfolio/)
-Full write-ups of client and freelance work — including a 60+ country AI-agent sourcing pipeline for Startup World Cup, and a churn model built for a segmented SaaS customer base.
+Full write-ups of client and freelance work:
+- **[Sourcing the World Cup](https://jasman123.github.io/jasman-portfolio/sourcing-the-world-cup/)** — a 60+ country AI-agent sourcing pipeline for Startup World Cup
+- **[Churn Rate Analysis](https://jasman123.github.io/jasman-portfolio/churn-rate-analysis/)** — a 90-day churn model for a segmented SaaS customer base, built on interpretable models only
+- **[Grounded Shop Assistant](https://jasman123.github.io/jasman-portfolio/grounded-shop-assistant/)** — a LangGraph chatbot for a confidential B2B store (client under NDA) that may only quote prices from a live lookup, checked in code and baselined against the store's existing chatbot
 
 ---
 
